@@ -1,0 +1,40 @@
+h1, h2, span{
+    color: red;
+}
+div p {
+    font-weight: 600;
+}
+ul li>span{
+    font-weight: 600;
+}
+ol li + li{
+    list-style: none;
+}
+h3 ~ h4{
+    color: aqua;
+}
+.block {
+            width: 150px;
+            height: 150px;
+            margin: 15px;
+            padding: 20px;
+            background-color: rgb(73, 197, 238);
+            text-align: center;
+           
+          
+        
+        }
+
+        #block1 {
+            background-color: lime;
+        }
+
+        
+        #block2 {
+            border-radius: 150px;
+        }
+
+  
+        .block_border {
+            border: 4px solid blue;
+        }
